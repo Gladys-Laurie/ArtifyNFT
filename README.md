@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ArtifyNFT 🎨
 
 A decentralized platform for digital art and creators, built on Ethereum blockchain with support for NFT minting, auctions, and marketplace functionality.
@@ -345,3 +346,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Built with ❤️ by the ArtifyNFT team**
 
 [Website](https://artifynft.com) | [Documentation](https://docs.artifynft.com) | [Discord](https://discord.gg/artifynft) | [Twitter](https://twitter.com/artifynft)
+=======
+# 18-1
+>>>>>>> 0f0256e08d734042e439d4311386a9eb92af1036
