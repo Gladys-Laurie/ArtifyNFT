@@ -87,7 +87,7 @@ jobs:
         run: npm ci
 
       - name: Download artifacts
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v5
         with:
           name: contract-artifacts
           path: contracts/artifacts/
@@ -124,7 +124,7 @@ jobs:
         run: npm ci
 
       - name: Download artifacts
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v5
         with:
           name: contract-artifacts
           path: contracts/artifacts/
@@ -157,7 +157,7 @@ jobs:
         run: npm ci
 
       - name: Download artifacts
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v5
         with:
           name: contract-artifacts
           path: contracts/artifacts/
@@ -195,7 +195,7 @@ jobs:
         run: npm ci
 
       - name: Download artifacts
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v5
         with:
           name: contract-artifacts
           path: contracts/artifacts/
