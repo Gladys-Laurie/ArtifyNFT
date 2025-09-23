@@ -63,7 +63,7 @@ jobs:
         run: npx hardhat compile
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: contract-artifacts
           path: contracts/artifacts/
@@ -133,7 +133,7 @@ jobs:
         run: npx hardhat test --gas-report
 
       - name: Upload gas report
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: gas-report
           path: gas-report.txt
@@ -169,7 +169,7 @@ jobs:
           args: '--json slither-report.json'
 
       - name: Upload security report
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: security-report
           path: slither-report.json
