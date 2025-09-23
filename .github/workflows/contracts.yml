@@ -163,7 +163,7 @@ jobs:
           path: contracts/artifacts/
 
       - name: Run Slither security analysis
-        uses: crytic/slither-action@v0.2.0
+        uses: crytic/slither-action@v0.4.1
         with:
           target: 'contracts/contracts'
           args: '--json slither-report.json'
