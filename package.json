@@ -47,7 +47,7 @@
     "cors": "^2.8.5",
     "helmet": "^7.0.0",
     "dotenv": "^16.3.1",
-    "multer": "^1.4.5-lts.1",
+    "multer": "^2.0.2",
     "ipfs-http-client": "^56.0.3",
     "sharp": "^0.32.1",
     "framer-motion": "^10.12.16",
