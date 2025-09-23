@@ -68,7 +68,7 @@
     "@testing-library/jest-dom": "^5.17.0",
     "jest-environment-jsdom": "^29.6.1",
     "hardhat": "^2.16.0",
-    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
     "@openzeppelin/contracts": "^4.9.2",
     "chai": "^4.3.7",
     "mocha": "^10.2.0",
