@@ -69,7 +69,7 @@
     "jest-environment-jsdom": "^29.6.1",
     "hardhat": "^2.16.0",
     "@nomicfoundation/hardhat-toolbox": "^2.0.0",
-    "@openzeppelin/contracts": "^4.9.2",
+    "@openzeppelin/contracts": "^5.4.0",
     "chai": "^4.3.7",
     "mocha": "^10.2.0",
     "prettier": "^3.0.0"
