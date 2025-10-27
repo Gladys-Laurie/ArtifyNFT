@@ -87,7 +87,7 @@ jobs:
         run: npm run build:frontend
 
       - name: Upload build artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v5
         with:
           name: frontend-build
           path: .next/
@@ -114,7 +114,7 @@ jobs:
         run: npm run build:backend
 
       - name: Upload build artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v5
         with:
           name: backend-build
           path: backend/dist/
